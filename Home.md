@@ -83,7 +83,7 @@ _starting the polish_
 By August 6th, pop-up suggestions for what to do when BG is too high or too low - can be turned off. UI improvements.
 
 #### Week 4
-_submitting to the App Store_ . 
+_submitting to the App Store_  
 Finished polish.  
 UI improvements. 
 
