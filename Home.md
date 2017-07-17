@@ -69,21 +69,21 @@ Calc screen for those who aren't eating and haven't done recent corrections
 ---
 
 ### MVP Milestones
-_[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]_
+_The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!_
 
 #### Week 1
-_finishing a usable build_
+_finishing a usable build_  
 By July 23rd, have all screens and segues correctly set up, all buttons, text fields, and labels in the correct places. Have basic Firebase database set up.  
 
 #### Week 2
 By July 30th, have full Firebase set up and all algorithms in place. UI looking good. All core features are set up.
 
 #### Week 3
-_starting the polish_
+_starting the polish_  
 By August 6th, pop-up suggestions for what to do when BG is too high or too low - can be turned off. UI improvements.
 
 #### Week 4
-_submitting to the App Store_
+_submitting to the App Store_ . 
 Finished polish.  
 UI improvements. 
 
