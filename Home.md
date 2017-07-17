@@ -39,15 +39,15 @@ If a user realizes that they've gone too low or too high, they'll quickly open m
 ### Technical
 
 #### Screens
-Opening screen with login/sign up options
-Create username and put in preferred name
-Stats screen where user can alter their carb ratios, ISF, and target BG
-Beginning calculation screen where user inputs whether or not they will be eating
-2 different screens that both ask if the user has done any corrections in the last 3 hrs
-Calc screen for those who are eating and have done recent corrections
-Calc screen for those who are eating and haven't done recent corrections
-Calc screen for those who aren't eating and have done recent corrections
-Calc screen for those who aren't eating and haven't done recent corrections
+Opening screen with login/sign up options   
+Create username and put in preferred name   
+Stats screen where user can alter their carb ratios, ISF, and target BG   
+Beginning calculation screen where user inputs whether or not they will be eating   
+2 different screens that both ask if the user has done any corrections in the last 3 hrs   
+Calc screen for those who are eating and have done recent corrections   
+Calc screen for those who are eating and haven't done recent corrections   
+Calc screen for those who aren't eating and have done recent corrections   
+Calc screen for those who aren't eating and haven't done recent corrections   
 
 
 #### External services
